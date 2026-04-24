@@ -1,3 +1,4 @@
+/*Corpo do site*/
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     display: flex;
@@ -7,7 +8,7 @@ body {
     padding: 30px 20px;
     background: linear-gradient(135deg, #eef2f7, #d9e7ff);
 }
-
+/*Classe container para o corpo do site*/
 .container {
     width: 100%;
     max-width: 450px;
@@ -16,24 +17,24 @@ body {
     border-radius: 20px;
     box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
 }
-
+/*Títulos do site*/
 h1, h2 {
     text-align: center;
     color: #1f2937;
     margin-bottom: 20px;
 }
-
+/*Classe para colocar uma margem nos inputs*/
 .inserir {
     margin-bottom: 18px;
 }
-
+/*Os nomes que ficam em cima dos inputs (etiquetas ("nome" ou "idade")*/
 label {
     display: block;
     margin-bottom: 6px;
     font-weight: 600;
     color: #374151;
 }
-
+/*Botões de inserir*/
 input {
     width: 100%;
     padding: 12px;
@@ -41,18 +42,13 @@ input {
     border-radius: 10px;
     font-size: 1rem;
 }
-
-input:focus {
-    outline: none;
-    border-color: #2563eb;
-}
-
+/*Classe em geral para os botões*/
 .butao {
     display: flex;
     gap: 12px;
     margin: 25px 0 20px;
 }
-
+/*Botões de adicionar e limpar*/
 .botoes {
     flex: 1;
     padding: 12px;
@@ -72,25 +68,25 @@ input:focus {
     background: linear-gradient(135deg, #ef4444, #dc2626);
     color: white;
 }
-
+/*Classe para a mensagem de erro*/
 .erro {
     color: #dc2626;
     font-weight: bold;
     text-align: center;
 }
-
+/*Classe para a mensagem para os maiores de idade*/
 .maior-idade {
     color: #16a34a;
     font-weight: bold;
     text-align: center;
 }
-
+/*Classe para a mensagem para os menores de idade*/
 .menor-idade {
     color: #ea580c;
     font-weight: bold;
     text-align: center;
 }
-
+/*Id para lista de usuários*/
 #lista-container {
     margin-top: 25px;
 }
