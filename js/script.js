@@ -1,8 +1,8 @@
 // constantes
-const form = document.getElementById('cadastro-form');
+const form = document.getElementById('form-cadastro');
 const inputNome = document.getElementById('nome');
 const inputIdade = document.getElementById('idade');
-const areaResultado = document.getElementById('mensagem-resultado');
+const areaResultado = document.getElementById('mensagem');
 const listaUsuarios = document.getElementById('lista-usuarios');
 const btnLimpar = document.getElementById('btn-limpar');
 
