@@ -1,0 +1,111 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin: 0;
+    padding: 30px 20px;
+    background: linear-gradient(135deg, #eef2f7, #d9e7ff);
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+h1, h2 {
+    text-align: center;
+    color: #1f2937;
+    margin-bottom: 20px;
+}
+
+.inserir {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #374151;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.butao {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0 20px;
+}
+
+.botoes {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#btn-adicionar {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+}
+
+#btn-limpar {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    color: white;
+}
+
+.erro {
+    color: #dc2626;
+    font-weight: bold;
+    text-align: center;
+}
+
+.maior-idade {
+    color: #16a34a;
+    font-weight: bold;
+    text-align: center;
+}
+
+.menor-idade {
+    color: #ea580c;
+    font-weight: bold;
+    text-align: center;
+}
+
+#lista-container {
+    margin-top: 25px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 10px;
+}
+
